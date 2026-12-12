@@ -4,7 +4,7 @@ A free, sourced checklist of what a Written Information Security Plan (WISP) for
 
 **Checked on:** December 12, 2026, against 16 CFR Part 314 (eCFR, current), IRS Publication 4557 (Rev. 6-2024), IRS Publication 5708 (Rev. 8-2024) and Form W-12 (Rev. 10-2026).
 
-Maintained by [CPA Security](https://cpa-security.com/), a registered fictitious name of Call Center Options, LLC. We sell WISP software for tax firms; this checklist is free to use without it. It is general information, not legal advice. For your firm's situation, ask your attorney or tax advisor.
+Maintained by [CPA Security](https://cpa-security.com/?utm_source=github&utm_medium=referral&utm_campaign=gh-repo-home), a registered fictitious name of Call Center Options, LLC. We sell WISP software for tax firms; this checklist is free to use without it. It is general information, not legal advice. For your firm's situation, ask your attorney or tax advisor.
 
 ## Why tax preparers need a WISP
 
@@ -85,10 +85,10 @@ Source: [Form W-12](https://www.irs.gov/pub/irs-pdf/fw12.pdf). The rule behind i
 
 ## Free tools and more reading from CPA Security
 
-- [Email security check for tax firms](https://cpa-security.com/email-check): free check of your domain's email security settings.
-- [Safeguards Rule checker](https://cpa-security.com/safeguards-rule-checker): two questions point you to the parts of the rule that bear on your answers, quoted and linked.
-- [WISP template for tax preparers: what to include](https://cpa-security.com/insights/wisp-template-tax-accounting-practice-what-to-include)
-- [WISP software for tax and accounting firms](https://cpa-security.com/wisp-software) (paid; plans and prices on [our pricing page](https://cpa-security.com/pricing))
+- [Email security check for tax firms](https://cpa-security.com/email-check?utm_source=github&utm_medium=referral&utm_campaign=gh-repo-email-check): free check of your domain's email security settings.
+- [Safeguards Rule checker](https://cpa-security.com/safeguards-rule-checker?utm_source=github&utm_medium=referral&utm_campaign=gh-repo-rule-checker): two questions point you to the parts of the rule that bear on your answers, quoted and linked.
+- [WISP template for tax preparers: what to include](https://cpa-security.com/insights/wisp-template-tax-accounting-practice-what-to-include?utm_source=github&utm_medium=referral&utm_campaign=gh-repo-wisp-article)
+- [WISP software for tax and accounting firms](https://cpa-security.com/wisp-software?utm_source=github&utm_medium=referral&utm_campaign=gh-repo-wisp-software) (paid; plans and prices on [our pricing page](https://cpa-security.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=gh-repo-pricing))
 
 ## Corrections
 
